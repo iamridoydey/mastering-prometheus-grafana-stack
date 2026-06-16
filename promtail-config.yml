@@ -1,0 +1,27 @@
+server:
+  http_listen_port: 9080
+  grpc_listen_port: 0
+
+positions:
+  filename: /tmp/positions.yaml      # tracks how far promtail has read each file
+
+clients:
+  - url: http://loki:3100/loki/api/v1/push
+
+scrape_configs:
+  - job_name: python_app
+    static_configs:
+      - targets:
+          - localhost
+        labels:
+          job: python_app
+          app: shoehub
+          __path__: /var/log/app.log
+
+    # parse the log line into structured labels
+    pipeline_stages:
+      - regex:
+          expression: '.*level=(?P<level>\w+).*app=(?P<app>\w+).*component=(?P<component>\w+).*'
+      - labels:
+          level:                     # extracted as a Loki label
+          component:                 # extracted as a Loki label

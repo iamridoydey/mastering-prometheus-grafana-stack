@@ -1,0 +1,73 @@
+version: "3.8"
+
+services:
+  prometheus:
+    image: prom/prometheus
+    networks:
+      - monitoring
+    ports:
+      - 9090:9090
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml
+      - ./prometheus_alerts:/etc/prometheus/rules
+
+  alertmanager:
+    image: prom/alertmanager
+    networks:
+      - monitoring
+    ports:
+      - 9093:9093
+    volumes:
+      - ./alertmanager.yml:/etc/alertmanager/alertmanager.yml
+
+  node_exporter:
+    image: prom/node-exporter
+    networks:
+      - monitoring
+    ports:
+      - 9100:9100
+
+  shoehub:
+    image: aussiearef/shoehub
+    networks:
+      - monitoring
+    ports:
+      - 8010:8080
+
+  grafana:
+    image: grafana/grafana-oss
+    networks:
+      - monitoring
+    ports:
+      - 3000:3000
+    depends_on:
+      - prometheus
+      - loki
+    environment:
+      GF_DATASOURCE: prometheus
+
+  loki:
+    image: grafana/loki:latest
+    networks:
+      - monitoring
+    ports:
+      - 3100:3100
+    volumes:
+      - ./loki-config.yml:/etc/loki/local-config.yaml
+    command: -config.file=/etc/loki/local-config.yaml
+
+  promtail:
+    image: grafana/promtail:latest
+    networks:
+      - monitoring
+    volumes:
+      - ./promtail-config.yml:/etc/promtail/config.yml
+      - .:/var/log                    # host logs
+      - /var/lib/docker/containers:/var/lib/docker/containers:ro  # docker logs
+    command: -config.file=/etc/promtail/config.yml
+    depends_on:
+      - loki
+
+networks:
+  monitoring:
+    external: false

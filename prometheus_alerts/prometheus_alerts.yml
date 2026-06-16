@@ -1,0 +1,11 @@
+groups:
+  - name: Prometheus_Alerts
+    rules:
+      - alert: prometheus_alerts
+        expr: up{job="prometheus"} == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Instance {{ $labels.instance }} is down"
+          description: "The target {{ $labels.instance }} with jobs {{ $labels.job }} is down"

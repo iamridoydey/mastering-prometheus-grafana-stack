@@ -1,0 +1,11 @@
+groups:
+  - name: Node_Exporter_Alerts
+    rules:
+      - alert: node_exporter_alerts
+        expr: up{job="node_exporter"} == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Instance {{ $labels.instance }} is down"
+          description: "The target {{ $labels.instance }} with jobs {{ $labels.job }} is down"

@@ -1,0 +1,11 @@
+groups:
+  - name: Showhub_Alerts
+    rules:
+      - alert: showhub_down
+        expr: up{job="shoehub"} == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Instance {{ $labels.instance }} is down"
+          description: "The target {{ $labels.instance }} with jobs {{ $labels.job }} is down"

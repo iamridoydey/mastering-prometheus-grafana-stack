@@ -1,0 +1,40 @@
+2026-06-16 00:35:15,354 level=INFO app=myapp component=database Information: Application running normally
+2026-06-16 00:35:16,354 level=WARNING app=myapp component=database Warning: Resource usage high
+2026-06-16 00:35:17,355 level=ERROR app=myapp component=backend Critical error: Database connection lost
+2026-06-16 00:35:18,355 level=INFO app=myapp component=database Information: Application running normally
+2026-06-16 00:35:19,356 level=WARNING app=myapp component=database Warning: Resource usage high
+2026-06-16 00:35:20,356 level=ERROR app=myapp component=backend Critical error: Database connection lost
+2026-06-16 00:35:21,357 level=INFO app=myapp component=backend Information: Application running normally
+2026-06-16 00:35:22,357 level=WARNING app=myapp component=database Warning: Resource usage high
+2026-06-16 00:35:23,357 level=ERROR app=myapp component=database Critical error: Database connection lost
+2026-06-16 00:35:24,358 level=INFO app=myapp component=database Information: Application running normally
+2026-06-16 00:35:37,131 level=INFO app=myapp component=backend Information: Application running normally
+2026-06-16 00:35:38,131 level=WARNING app=myapp component=database Warning: Resource usage high
+2026-06-16 00:35:39,132 level=ERROR app=myapp component=backend Critical error: Database connection lost
+2026-06-16 00:35:40,132 level=INFO app=myapp component=backend Information: Application running normally
+2026-06-16 00:35:41,133 level=WARNING app=myapp component=database Warning: Resource usage high
+2026-06-16 00:35:42,133 level=ERROR app=myapp component=backend Critical error: Database connection lost
+2026-06-16 00:35:43,134 level=INFO app=myapp component=backend Information: Application running normally
+2026-06-16 00:35:44,134 level=WARNING app=myapp component=database Warning: Resource usage high
+2026-06-16 00:35:45,135 level=ERROR app=myapp component=database Critical error: Database connection lost
+2026-06-16 00:35:46,135 level=INFO app=myapp component=database Information: Application running normally
+2026-06-16 00:43:02,708 level=INFO app=myapp component=database Information: Application running normally
+2026-06-16 00:43:03,708 level=WARNING app=myapp component=database Warning: Resource usage high
+2026-06-16 00:43:04,708 level=ERROR app=myapp component=backend Critical error: Database connection lost
+2026-06-16 00:43:05,709 level=INFO app=myapp component=database Information: Application running normally
+2026-06-16 00:43:06,709 level=WARNING app=myapp component=backend Warning: Resource usage high
+2026-06-16 00:43:07,710 level=ERROR app=myapp component=database Critical error: Database connection lost
+2026-06-16 00:43:08,710 level=INFO app=myapp component=backend Information: Application running normally
+2026-06-16 00:43:09,710 level=WARNING app=myapp component=backend Warning: Resource usage high
+2026-06-16 00:43:10,711 level=ERROR app=myapp component=backend Critical error: Database connection lost
+2026-06-16 00:43:11,711 level=INFO app=myapp component=database Information: Application running normally
+2026-06-16 00:53:46,549 level=INFO app=myapp component=backend Information: Application running normally
+2026-06-16 00:53:47,549 level=WARNING app=myapp component=database Warning: Resource usage high
+2026-06-16 00:53:48,550 level=ERROR app=myapp component=database Critical error: Database connection lost
+2026-06-16 00:53:49,551 level=INFO app=myapp component=backend Information: Application running normally
+2026-06-16 00:53:50,551 level=WARNING app=myapp component=backend Warning: Resource usage high
+2026-06-16 00:53:51,551 level=ERROR app=myapp component=backend Critical error: Database connection lost
+2026-06-16 00:53:52,552 level=INFO app=myapp component=backend Information: Application running normally
+2026-06-16 00:53:53,552 level=WARNING app=myapp component=backend Warning: Resource usage high
+2026-06-16 00:53:54,553 level=ERROR app=myapp component=backend Critical error: Database connection lost
+2026-06-16 00:53:55,553 level=INFO app=myapp component=backend Information: Application running normally

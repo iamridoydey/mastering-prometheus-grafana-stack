@@ -1,0 +1,24 @@
+global:
+  resolve_timeout: 5s
+  smtp_from: "iamridoydey@gmail.com"
+  smtp_smarthost: "smtp.gmail.com:587"
+  smtp_auth_username: "iamridoydey@gmail.com"
+  smtp_auth_password: "ipzo vnri hxng vutk"
+  smtp_require_tls: true
+
+
+route:
+  receiver: "default_receiver"
+  routes:
+    - receiver: "node_exporter_down"
+      matchers:
+        - severity=critical
+  
+receivers:
+  - name: "default_receiver"
+    email_configs:
+      - to: "iamridoydey25@gmail.com"
+  - name: "node_exporter_down"
+    email_configs:
+      - to: "iamridoydey25@gmail.com"
+
